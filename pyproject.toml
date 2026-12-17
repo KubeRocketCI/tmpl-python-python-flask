@@ -25,7 +25,7 @@ test = [
     "pylint==4.0.5",
 ]
 dev = [
-    "twine==6.2.0",
+    "twine==7.0.0",
 ]
 
 [tool.setuptools.dynamic]
